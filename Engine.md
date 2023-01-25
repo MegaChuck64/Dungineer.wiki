@@ -1,12 +1,12 @@
 
-### Shared Project instead of a class library.
+### Shared Project instead of class library
 This was because that's how monogames default template was made. <br>
 Consider making this a class library.
 
 ---
 
-### This should have code that we could use in different games
-There's alot of specific stuff in BaseGame and BaseScreen that needs to be generalized. <br>
+### Reusable game library
+There's alot of game specific stuff in BaseGame and BaseScreen that needs to be generalized. Stuff like screen size. <br>
 We're doing a pseudo ECS system. Really need to figure that out. <br>
 See content loading page <br>
 
