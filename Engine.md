@@ -19,4 +19,5 @@ We have to use MGCB pipeline because of fonts. Textures can easily be loaded fro
 * Look into lower level or 3rd party systems
 
 Going to continue using it for now with intent to automate the process a bit more (i.e. tie into the project build)
+*Edit 2/1/23 - Textures can't be 'easily loaded' from files if we want it to remain cross platform, unless we used a library like ImageSharp...
 
